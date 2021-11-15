@@ -1,11 +1,11 @@
-# Student Name: Home Page 
+# Student Name: Neelam Kaur
 ## Student ID: {22043508}
 
 [Markdown Guide](https://www.markdownguide.org/getting-started/)
 
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 
-## Course: {Student Course}
+## Course: {Bsc(hons)computing}
 A paragraph of your interests in computing and why you enrolled in your course
 
 ## CO452 Lesson : {Fri 13:00 Derek}
