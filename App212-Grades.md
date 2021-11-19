@@ -80,6 +80,8 @@ Code needs to be added to:-
 8. Print out the average mark and grade in the Student transcript.
 ![Enrolments Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Neelam11111/blob/master/app212-grades/tests/test2.PNG)
 
+[Link to the Terminal Window Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-Neelam11111/blob/master/app212-grades/tests/test2.txt)
+
 ## Data Validation Testing
 
 1. Test that a mark of less than 40 results in a Fail grade and no overall course grade.
