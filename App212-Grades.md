@@ -78,6 +78,7 @@ Code needs to be added to:-
 6. Print out the Student Transcript with four grades.
 7. Calculate an average mark and grade for the Student's course.
 8. Print out the average mark and grade in the Student transcript.
+![Enrolments Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Neelam11111/blob/master/app212-grades/tests/test2.PNG)
 
 ## Data Validation Testing
 
