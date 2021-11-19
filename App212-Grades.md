@@ -61,6 +61,8 @@ The following tests should be carried out first without any coding:-
 7. Set a value for the ModuleMark
 8. Add a ModuleMark to a student
 9. Print out the Transcript.
+![Enrolments Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage1.jpg)    
+
 
 [Link to the Terminal Window Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Neelam11111/blob/master/app212-grades/tests/Test01.txt)   
 ## Testing Stage 2
