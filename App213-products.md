@@ -68,7 +68,7 @@ Test stage 2 of your app by:-
 <em>To be added by the student</em>
 
 [A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Neelam11111/commit/26746bf722a728ebcc4ce46a4eb1762eb60dcb6f)     
-[A Link to the Terminal Window Printout of Tests Stage 2]()        
+[A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-Neelam11111/commit/26746bf722a728ebcc4ce46a4eb1762eb60dcb6f)        
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
